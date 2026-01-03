@@ -1,0 +1,13 @@
+[package]
+name = "ch224"
+version = "0.1.0"
+edition = "2024"
+description = "CH224 Driver"
+repository = "https://github.com/Orange-Murker/ch224"
+license = "MIT OR Apache-2.0"
+keywords = ["CH224", "USB-PD"]
+categories = ["embedded", "no-std", "no-std::no-alloc"]
+
+[dependencies]
+embedded-hal = "1.0.0"
+bitflags = "2.10.0"
